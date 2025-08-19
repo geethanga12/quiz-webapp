@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Page</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="CSS/quiz.css" />
+</head>
+<body>
+  <div class="h-screen w-full bg-cover bg-center" style="background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url('assets/bgimg.png'); background-size: cover; height: 100vh;">
+    
+    <header class="h-[80px] w-full bg-[#5EB562] flex items-center justify-between px-6 text-white">
+      <a href="index.html"><img src="assets/FAQ.png" alt="FAQ icon" class="h-[80px]"/></a>
+      <div id="displayName" class="input-name js-name"></div>
+    </header>
+
+    <div class="timer font-semibold text-[25px] absolute right-[40px] top-[120px]">
+      Time Left: <span id="timer">20</span>s
+    </div>
+
+    <!-- Question Box -->
+    <main class="flex flex-col justify-center items-center h-[calc(100vh-80px)] px-4">
+      <div id="question-container" class="flex flex-col items-center">
+        <h2 id="question-number" class="text-[32px] font-semibold mb-4">Question 1/5</h2>
+        <div class="bg-white bg-opacity-90 p-8 rounded flex flex-col gap-y-[20px] justify-center items-center shadow-lg max-w-xl w-[500px] h-[400px] text-center">
+          <h1 id="question-text" class="text-xl font-semibold mb-6">Question text</h1>
+          <!-- Options -->
+          <form id="options-form" class="space-y-4 text-left flex flex-col gap-y-[20px]">
+            <!-- Options here -->
+          </form>
+        </div>
+        <!-- Next Button -->
+        <div>
+          <button id="next-button" class="mt-6 bg-[#5EB562] text-white px-[60px] py-[12px] rounded hover:bg-green-600 relative top-[0px] left-[170px]">
+            Next
+          </button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div id="result-container" class="hidden flex flex-col items-center">
+        <div class="bg-white bg-opacity-90 p-8 rounded flex flex-col gap-y-[20px] justify-center items-center shadow-lg max-w-xl w-[500px] h-[400px] text-center">
+          <h1 class="text-xl font-semibold mb-6">Quiz Completed!</h1>
+          <p id="result-text" class="text-lg"></p>
+          <button id="restart-button" class="mt-6 bg-[#5EB562] text-white px-[60px] py-[12px] rounded hover:bg-green-600">
+            Thank You
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="JS/quiz.js"></script>
+</body>
+</html>

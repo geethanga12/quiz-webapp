@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main>
+      <section class="flex flex-col min-h-screen">
+        <!-- Nav Bar -->
+        <nav class="h-[100px] bg-[#5EB562] w-full flex items-center">
+          <img class="ml-[50px] h-[100px]" src="assets/FAQ.png" alt="logo" />
+        </nav>
+
+        <!-- Login Container -->
+        <div class="flex-1 flex justify-center items-center">
+          <div
+            class="bg-[#E3F2E9] w-[500px] h-[500px] px-[20px] flex flex-col gap-[20px] justify-center items-center max-w-md rounded-lg shadow-md"
+          >
+            <h1 class="text-2xl text-[#5EB562] font-bold mb-6">Login</h1>
+            <div class="mb-6">
+              <img
+                src="assets/Ellipse 5.png"
+                alt="log-box-img"
+                class="w-32 h-32 mx-auto"
+              />
+            </div>
+            <div class="mb-6">
+              <input
+                id="nameInput1"
+                type="text"
+                placeholder="Name"
+                class="border h-[30px] w-[350px] p-5 border-green-500 rounded focus:outline-none focus:ring-2 focus:ring-green-400"
+              />
+            </div>
+            <button
+              onclick="logInName()"
+              class="bg-[#5EB562] text-white py-2 rounded hover:bg-green-600 px-[100px]"
+            >
+              Start
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="JS/index.js"></script>
+  </body>
+</html>
